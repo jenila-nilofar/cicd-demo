@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   build-and-push:
-    runs-on: nginx-latest
+    runs-on: ubuntu-latest
 
     steps:
       - name: Check out the repository
